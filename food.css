@@ -61,14 +61,14 @@ main{
 }
 .main-con{
     margin: 0 auto;
-    border: 1px solid green;
+    /* border: 1px solid green; */
     width: 90%;
     display: grid;
     grid-template-columns: 1fr 1fr 1fr;
     gap: 15px;
 }
 .food-con{
-    border: 1px solid black;
+    /* border: 1px solid black; */
 }
 .food-con img{
     width: 100%;
@@ -91,5 +91,8 @@ main{
     object-fit: cover;
 }
 .footer{
-    
+    text-align: center;
+    background-color: black;
+    color: white;
+    padding: 20px;
 }
